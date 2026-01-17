@@ -1,0 +1,32 @@
+.left{
+    color: white;
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    
+}
+
+h1{
+    font-size: 40px;
+    width: 380px;
+    margin-bottom: 15px;
+}
+
+#marker{
+    color: blueviolet;
+}
+
+#para{
+    text-align: left;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.bottom{
+    display: flex;
+    justify-content: space-between;
+
+
+}
